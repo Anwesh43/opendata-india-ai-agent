@@ -8,7 +8,7 @@ load_dotenv()
 
 agent = Agent(
     model = "openai-chat:gpt-5.5",
-    system_prompt = SYSTEM_PROMPT",
+    system_prompt = SYSTEM_PROMPT,
     tools = [getIndiaOpenDataForResource, getOpenDataResourceId, getOpenDataResourceKeys]
 )
 
